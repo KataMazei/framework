@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бургер  и Фри — О нас</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-cream: #fffaf2;
+      --brand-red: #d9381e;
+      --brand-yellow: #ffb703;
+      --brand-dark: #2b2118;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--brand-dark);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .navbar-custom {
+      background-color: var(--brand-dark);
+    }
+
+    .btn-brand {
+      background-color: var(--brand-red);
+      color: #fff;
+      border: none;
+    }
+
+    .btn-brand:hover {
+      background-color: #b82b14;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html">🍔 Бургер & Фри</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Меню</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">О нас</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">Отзывы</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-warning fw-semibold btn-sm px-3" href="index.html#cart-block">
+              Корзина: <span id="nav-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border">
+      <h1 class="fw-bold mb-3">О нас</h1>
+      <p class="lead text-muted mb-4">
+        Готовим на открытом гриле из свежих продуктов сразу после вашего заказа. Никаких заготовок!
+      </p>
+
+      <div class="row text-center g-4">
+        <div class="col-12 col-md-4">
+          <div class="p-3 bg-light rounded-3 h-100">
+            <div class="fs-1 mb-2">🔥</div>
+            <h5 class="fw-bold">Свежий гриль</h5>
+            <p class="text-muted small mb-0">Никакой заморозки — жарим котлеты только после оформления заказа.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="p-3 bg-light rounded-3 h-100">
+            <div class="fs-1 mb-2">🚀</div>
+            <h5 class="fw-bold">Быстрая доставка</h5>
+            <p class="text-muted small mb-0">Привезём горячим по городу за 30–40 минут в термосумке.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="p-3 bg-light rounded-3 h-100">
+            <div class="fs-1 mb-2">🥬</div>
+            <h5 class="fw-bold">Свежие овощи</h5>
+            <p class="text-muted small mb-0">Каждое утро получаем свежие булочки из пекарни и хрустящие овощи.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <a href="index.html#menu" class="btn btn-brand px-4 rounded-pill">Перейти к меню</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="navbar-custom text-white py-4 mt-5">
+    <div class="container text-center text-md-start">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 mb-2 mb-md-0">
+          <h5 class="fw-bold mb-1">🍔 Бургер и Фри</h5>
+          <p class="small text-white-50 mb-0">Работаем ежедневно с 10:00 до 23:00 • Бельцы</p>
+        </div>
+        <div class="col-12 col-md-6 text-md-end">
+          <p class="mb-0 small">Телефон доставки: <strong>+373 (60) 123-456</strong></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    try {
+      const cart = JSON.parse(localStorage.getItem('burger_fri_cart')) || [];
+      const count = cart.reduce((acc, item) => acc + Number(item.qty), 0);
+      document.getElementById('nav-count').textContent = count;
+    } catch {}
+  </script>
+</body>
+</html>
