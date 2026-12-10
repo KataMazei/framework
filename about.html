@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Бургер  и Фри — О нас</title>
+  <title>Бургер и Фри — О нас</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <style>
@@ -17,11 +19,52 @@
     body {
       background-color: var(--bg-cream);
       color: var(--brand-dark);
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'Rubik', 'Segoe UI', sans-serif;
+    }
+
+    h1, h2, h3, h4, h5, .navbar-brand {
+      font-family: 'Comfortaa', 'Rubik', sans-serif;
     }
 
     .navbar-custom {
       background-color: var(--brand-dark);
+    }
+
+    .about-hero {
+      background: linear-gradient(135deg, #fff1d6 0%, #ffe0a3 100%);
+      border-bottom: 3px solid var(--brand-yellow);
+    }
+
+    .feature-card {
+      background-color: #ffffff;
+      border: 2px solid #f2dfb9;
+      border-radius: 20px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(43, 33, 24, 0.09);
+    }
+
+    .stat-box {
+      background-color: #fff6e3;
+      border: 2px dashed #ffb703;
+      border-radius: 18px;
+    }
+
+    .step-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--brand-yellow);
+      color: var(--brand-dark);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
     }
 
     .btn-brand {
@@ -53,7 +96,7 @@
           <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
           <li class="nav-item"><a class="nav-link" href="reviews.html">Отзывы</a></li>
           <li class="nav-item mt-2 mt-lg-0">
-            <a class="btn btn-warning fw-semibold btn-sm px-3" href="index.html#cart-block">
+            <a class="btn btn-warning fw-semibold btn-sm px-3 rounded-pill" href="index.html#cart-block">
               Корзина: <span id="nav-count">0</span>
             </a>
           </li>
@@ -61,42 +104,231 @@
       </div>
     </div>
   </nav>
-
-  <main class="container my-5">
-    <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border">
-      <h1 class="fw-bold mb-3">О нас</h1>
-      <p class="lead text-muted mb-4">
-        Готовим на открытом гриле из свежих продуктов сразу после вашего заказа. Никаких заготовок!
-      </p>
-
-      <div class="row text-center g-4">
-        <div class="col-12 col-md-4">
-          <div class="p-3 bg-light rounded-3 h-100">
-            <div class="fs-1 mb-2">🔥</div>
-            <h5 class="fw-bold">Свежий гриль</h5>
-            <p class="text-muted small mb-0">Никакой заморозки — жарим котлеты только после оформления заказа.</p>
+  <header class="about-hero py-5">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-12 col-lg-8">
+          <span class="badge bg-danger rounded-pill px-3 py-2 mb-2">Наша история в Бельцах</span>
+          <h1 class="display-5 fw-bold mb-3">О нас — вкусно, громко и по-настоящему сочно</h1>
+          <p class="lead text-muted mb-0">
+            «Бургер и Фри» появился из простой идеи: делать уличную еду без компромиссов — с хрустящей корочкой, честными порциями и настроением, ради которого хочется вернуться.
+            </p>
+        </div>
+        <div class="col-12 col-lg-4 text-lg-end">
+          <div class="d-inline-flex flex-column gap-2">
+            <a href="index.html#menu" class="btn btn-brand btn-lg px-4 rounded-pill shadow-sm">🍔 Смотреть меню</a>
+            <a href="reviews.html" class="btn btn-outline-dark px-4 rounded-pill bg-white bg-opacity-75">⭐ Отзывы гостей</a>
           </div>
         </div>
-        <div class="col-12 col-md-4">
-          <div class="p-3 bg-light rounded-3 h-100">
-            <div class="fs-1 mb-2">🚀</div>
-            <h5 class="fw-bold">Быстрая доставка</h5>
-            <p class="text-muted small mb-0">Привезём горячим по городу за 30–40 минут в термосумке.</p>
-          </div>
-        </div>
-        <div class="col-12 col-md-4">
-          <div class="p-3 bg-light rounded-3 h-100">
-            <div class="fs-1 mb-2">🥬</div>
-            <h5 class="fw-bold">Свежие овощи</h5>
-            <p class="text-muted small mb-0">Каждое утро получаем свежие булочки из пекарни и хрустящие овощи.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="mt-4">
-        <a href="index.html#menu" class="btn btn-brand px-4 rounded-pill">Перейти к меню</a>
       </div>
     </div>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- Блок фактов / цифр -->
+    <section class="row g-3 text-center mb-5">
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">30 мин</div>
+          <div class="small text-muted">средняя подача и доставка</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">0%</div>
+          <div class="small text-muted">заготовок «на вчера» на гриле</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">10:00–23:00</div>
+          <div class="small text-muted">работаем каждый день без выходных</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">MDL</div>
+          <div class="small text-muted">честные цены в молдавских леях</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Почему нас выбирают -->
+    <section class="mb-5">
+      <h2 class="fw-bold mb-4">Почему гости выбирают нас</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="feature-card p-4 h-100 text-center">
+            <div class="fs-1 mb-2">🔥</div>
+            <h5 class="fw-bold">Свежий гриль</h5>
+            <p class="text-muted small mb-0">
+              Никакой заморозки — жарим котлеты и хрустящую курочку только после оформления заказа, чтобы всё приехало горячим.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="feature-card p-4 h-100 text-center">
+            <div class="fs-1 mb-2">🚀</div>
+            <h5 class="fw-bold">Быстрая доставка</h5>
+            <p class="text-muted small mb-0">
+              Бережно упаковываем бургеры, фри и напитки в термосумки и везём по Бельцам так, чтобы картошка оставалась хрустящей.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="feature-card p-4 h-100 text-center">
+            <div class="fs-1 mb-2">🥬</div>
+            <h5 class="fw-bold">Свежие овощи и соусы</h5>
+            <p class="text-muted small mb-0">
+              Мягкие булочки, сочные томаты, хрустящий салат и фирменные соусы собираем в один баланс вкуса без лишней тяжести.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как собирается заказ -->
+    <section class="bg-white p-4 p-md-5 rounded-4 shadow-sm border mb-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-lg-7">
+          <h2 class="fw-bold mb-3">Как рождается твой заказ</h2>
+          <p class="text-muted mb-4">
+            Мы не держим готовые горы бургеров под лампой — каждый заказ собирается по шагам, пока ты выбираешь соус и напиток.
+          </p>
+
+          <div class="d-flex flex-column gap-3">
+            <div class="d-flex align-items-start gap-3">
+              <span class="step-badge">1</span>
+              <div>
+                <h6 class="fw-bold mb-1">Разогреваем гриль и булочки</h6>
+                <p class="text-muted small mb-0">Подрумяниваем булочку до лёгкой корочки, чтобы она держала соус и не размокала.</p>
+              </div>
+              </p>
+        </div>
+        <div class="col-12 col-lg-4 text-lg-end">
+          <div class="d-inline-flex flex-column gap-2">
+            <a href="index.html#menu" class="btn btn-brand btn-lg px-4 rounded-pill shadow-sm">🍔 Смотреть меню</a>
+            <a href="reviews.html" class="btn btn-outline-dark px-4 rounded-pill bg-white bg-opacity-75">⭐ Отзывы гостей</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- Блок фактов / цифр -->
+    <section class="row g-3 text-center mb-5">
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">30 мин</div>
+          <div class="small text-muted">средняя подача и доставка</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">0%</div>
+          <div class="small text-muted">заготовок «на вчера» на гриле</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">10:00–23:00</div>
+          <div class="small text-muted">работаем каждый день без выходных</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-box p-3 h-100">
+          <div class="fs-2 fw-bold text-danger">MDL</div>
+          <div class="small text-muted">честные цены в молдавских леях</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Почему нас выбирают -->
+    <section class="mb-5">
+      <h2 class="fw-bold mb-4">Почему гости выбирают нас</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="feature-card p-4 h-100 text-center">
+            <div class="fs-1 mb-2">🔥</div>
+            <h5 class="fw-bold">Свежий гриль</h5>
+            <p class="text-muted small mb-0">
+              Никакой заморозки — жарим котлеты и хрустящую курочку только после оформления заказа, чтобы всё приехало горячим.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="feature-card p-4 h-100 text-center">
+            <div class="fs-1 mb-2">🚀</div>
+            <h5 class="fw-bold">Быстрая доставка</h5>
+            <p class="text-muted small mb-0">
+              Бережно упаковываем бургеры, фри и напитки в термосумки и везём по Бельцам так, чтобы картошка оставалась хрустящей.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="feature-card p-4 h-100 text-center">
+            <div class="fs-1 mb-2">🥬</div>
+            <h5 class="fw-bold">Свежие овощи и соусы</h5>
+            <p class="text-muted small mb-0">
+              Мягкие булочки, сочные томаты, хрустящий салат и фирменные соусы собираем в один баланс вкуса без лишней тяжести.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white p-4 p-md-5 rounded-4 shadow-sm border mb-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-lg-7">
+          <h2 class="fw-bold mb-3">Как рождается твой заказ</h2>
+          <p class="text-muted mb-4">
+            Мы не держим готовые горы бургеров под лампой — каждый заказ собирается по шагам, пока ты выбираешь соус и напиток.
+          </p>
+
+          <div class="d-flex flex-column gap-3">
+            <div class="d-flex align-items-start gap-3">
+              <span class="step-badge">1</span>
+              <div>
+                <h6 class="fw-bold mb-1">Разогреваем гриль и булочки</h6>
+                <p class="text-muted small mb-0">Подрумяниваем булочку до лёгкой корочки, чтобы она держала соус и не размокала.</p>
+              </div>
+              </div>
+            <div class="d-flex align-items-start gap-3">
+              <span class="step-badge">2</span>
+              <div>
+                <h6 class="fw-bold mb-1">Жарим мясо и картофель фри</h6>
+                <p class="text-muted small mb-0">Котлета или хрустящее филе идут на огонь, а золотистая фри приправляется солью прямо перед упаковкой.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3">
+              <span class="step-badge">3</span>
+              <div>
+                <h6 class="fw-bold mb-1">Собираем и отправляем к тебе</h6>
+                <p class="text-muted small mb-0">Добавляем сыр, овощи, соус и передаём заказ в доставку или на выдачу.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <div class="p-4 rounded-4 h-100" style="background-color: #fff6e3; border: 1px solid #f0dfb8;">
+            <div class="fs-2 mb-2">💛</div>
+            <h4 class="fw-bold mb-2">Наш принцип</h4>
+            <p class="text-muted mb-3">
+              Если порция не радует — мы это исправляем. Нам важно, чтобы «Бургер и Фри» был тем самым местом для обеда с друзьями, ужина после пар или позднего перекуса.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="index.html#menu" class="btn btn-brand rounded-pill px-4">Заказать сейчас</a>
+              <a href="contacts.html" class="btn btn-outline-secondary rounded-pill px-3 bg-white">Где мы находимся</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="navbar-custom text-white py-4 mt-5">
