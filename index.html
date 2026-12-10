@@ -1,30 +1,34 @@
-<!DOCTYPE! html>
+<!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewsport" content="width=device-width, initial-scale=1.0">
-    <title>Бургер и фри - Вкусный перекус</title> 
-    <link href=://cdn.jsdelivr.net/nmp/bootstrap@4.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-      :root {
-        --bg-cream: #fffaf2;
-        --brand-red: #d9381e;
-        --brand-yellow: #ffb703;
-        --brand-dark: #2b2118;
-      } 
-      body {
-        background-color: var(--bg-cream);
-        color: var(--brand-dark);
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      }
-      .navbar-custom { 
-        background-color: var(--brand-dark);
-      }
-        .hero-section {
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бургер и фри - Вкусный перекус</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #fffaf2;
+      --brand-red: #d9381e;
+      --brand-yellow: #ffb703;
+      --brand-dark: #2b2118;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--brand-dark);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .navbar-custom {
+      background-color: var(--brand-dark);
+    }
+
+    .hero-section {
       background: linear-gradient(135deg, #fff1d6 0%, #ffe0a3 100%);
-        border-bottom: 3px solid var(--brand-yellow);
-      } 
-      .hero-img {
+      border-bottom: 3px solid var(--brand-yellow);
+    }
+
+    .hero-img {
       width: 100%;
       max-width: 360px;
       height: 240px;
@@ -52,26 +56,29 @@
     .food-card:hover {
       transform: translateY(-4px);
       box-shadow: 0 8px 20px rgba(43, 33, 24, 0.08);
-    } 
-      .food-img {
-        width: 100%
-        height: 160px;
-        object-fit: cover;
-        border-radius: 12px;
-        background-color: #fff5e1;
+    }
+
+    .food-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+      background-color: #fff5e1;
+    }
+
+    @media (min-width: 992px) {
+      .sticky-cart {
+        position: sticky;
+        top: 85px;
       }
-      @media (min-width: 992px) {
-        .sticky-cart {
-          pozition: sticky;
-          top: 85px;
-        }
-      }
-    </style>
-  </head> 
-  <body> 
-    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
     <div class="container">
-      <a class="navbar-brand fw-bold fs-4" href="index.html"> Бургер и Фри</a>
+      <a class="navbar-brand fw-bold fs-4" href="index.html">🍔 Бургер и Фри</a>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
         <span class="navbar-toggler-icon"></span>
@@ -87,12 +94,13 @@
             <a class="btn btn-warning fw-semibold btn-sm px-3" href="#cart-block">
               Корзина: <span id="nav-count">0</span>
             </a>
-          </li> 
+          </li>
         </ul>
       </div>
     </div>
-    </nav> 
-    <header class="hero-section py-5">
+  </nav>
+
+  <header class="hero-section py-5">
     <div class="container">
       <div class="row align-items-center gy-4">
         <div class="col-12 col-lg-7 text-center text-lg-start">
@@ -104,7 +112,6 @@
           <a href="#menu" class="btn btn-brand btn-lg px-4 rounded-pill shadow-sm">Выбрать в меню</a>
         </div>
         <div class="col-12 col-lg-5 text-center">
-          <!-- Замени src на путь к своей фотографии для главного баннера -->
           <img
             src="images/hero-burger.jpg"
             alt="Сочные бургеры и картошка фри"
@@ -114,8 +121,9 @@
         </div>
       </div>
     </div>
-  </header> 
-    <main class="container my-5" id="menu">
+  </header>
+
+  <main class="container my-5" id="menu">
     <div class="row g-4">
 
       <!-- Левая колонка: МЕНЮ -->
@@ -123,7 +131,6 @@
         <h2 class="fw-bold mb-4">Наше меню</h2>
 
         <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3" id="menu-list">
-
           <!-- Карточка 1 -->
           <div class="col">
             <div class="card h-100 food-card p-3">
@@ -190,7 +197,8 @@
                 </div>
               </div>
             </div>
-          </div> 
+          </div>
+
           <!-- Карточка 5 -->
           <div class="col">
             <div class="card h-100 food-card p-3">
@@ -260,7 +268,7 @@
     <div class="container text-center text-md-start">
       <div class="row align-items-center">
         <div class="col-12 col-md-6 mb-2 mb-md-0">
-          <h5 class="fw-bold mb-1"> Бургер и Фри</h5>
+          <h5 class="fw-bold mb-1">🍔 Бургер и Фри</h5>
           <p class="small text-white-50 mb-0">Работаем ежедневно с 10:00 до 23:00 • Бельцы</p>
         </div>
         <div class="col-12 col-md-6 text-md-end">
@@ -270,6 +278,7 @@
     </div>
   </footer>
 
+  <!-- МОДАЛЬНОЕ ОКНО ОФОРМЛЕНИЯ ЗАКАЗА -->
   <div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content rounded-4 border-0">
@@ -305,10 +314,8 @@
     </div>
   </div>
 
-  <!-- Подключаем JS-скрипт Bootstrap 5 -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-  <!-- Логика корзины и заказа -->
   <script>
     const CART_KEY = 'burger_fri_cart';
     let cart = [];
@@ -376,7 +383,7 @@
         totalSum += itemSum;
         totalCount += Number(item.qty);
 
-        html += `
+        html += 
           <li class="list-group-item px-0 d-flex justify-content-between align-items-center">
             <div>
               <div class="fw-semibold">${item.name}</div>
@@ -392,8 +399,7 @@
 
       html += '</ul>';
       cartContainer.innerHTML = html;
-
-      totalEl.textContent = totalSum;
+    totalEl.textContent = totalSum;
       modalTotalEl.textContent = totalSum;
       navCountEl.textContent = totalCount;
       checkoutBtn.disabled = false;
@@ -410,7 +416,7 @@
       const modalInstance = bootstrap.Modal.getInstance(modalEl);
       modalInstance.hide();
 
-      alert(Спасибо, ${name}! Ваш заказ на сумму ${finalSum} леев принят.\nДоставим по адресу: ${address} в течение 30 минут!`);
+      alert(Спасибо, ${name}! Ваш заказ на сумму ${finalSum} леев принят.\nДоставим по адресу: ${address} в течение 30 минут!);
 
       this.reset();
       clearCart();
@@ -420,4 +426,3 @@
   </script>
 </body>
 </html>
-    
