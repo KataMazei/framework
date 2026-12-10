@@ -68,4 +68,50 @@
       }
     </style>
   </head> 
-  <body>
+  <body> 
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="index.html"> Бургер и Фри</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Меню</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">О нас</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">Отзывы</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-warning fw-semibold btn-sm px-3" href="#cart-block">
+              Корзина: <span id="nav-count">0</span>
+            </a>
+          </li> 
+        </ul>
+      </div>
+    </div>
+    </nav> 
+    <header class="hero-section py-5">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-12 col-lg-7 text-center text-lg-start">
+          <span class="badge bg-danger mb-2 px-3 py-2">Горячая доставка за 30 минут</span>
+          <h1 class="display-5 fw-bold mb-3">Сочные бургеры и хрустящая картошка фри</h1>
+          <p class="lead text-muted mb-4">
+            Готовим на открытом гриле из свежих продуктов сразу после вашего заказа. Никаких заготовок!
+          </p>
+          <a href="#menu" class="btn btn-brand btn-lg px-4 rounded-pill shadow-sm">Выбрать в меню</a>
+        </div>
+        <div class="col-12 col-lg-5 text-center">
+          <!-- Замени src на путь к своей фотографии для главного баннера -->
+          <img
+            src="images/hero-burger.jpg"
+            alt="Сочные бургеры и картошка фри"
+            class="hero-img shadow-sm"
+            onerror="this.style.display='none'"
+          >
+        </div>
+      </div>
+    </div>
+  </header>
