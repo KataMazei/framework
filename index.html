@@ -114,4 +114,310 @@
         </div>
       </div>
     </div>
-  </header>
+  </header> 
+    <main class="container my-5" id="menu">
+    <div class="row g-4">
+
+      <!-- Левая колонка: МЕНЮ -->
+      <div class="col-12 col-lg-8">
+        <h2 class="fw-bold mb-4">Наше меню</h2>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3" id="menu-list">
+
+          <!-- Карточка 1 -->
+          <div class="col">
+            <div class="card h-100 food-card p-3">
+              <img src="images/burger-classic.jpg" alt="Классик Бургер" class="food-img mb-3" onerror="this.style.display='none'">
+              <div class="card-body p-0 d-flex flex-column">
+                <h5 class="card-title fw-bold">Классик Бургер</h5>
+                <p class="card-text text-muted small flex-grow-1">Говяжья котлета, сыр чеддер, томат, салат и фирменный соус.</p>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="fw-bold fs-5 text-danger">65 леев</span>
+                  <button class="btn btn-brand btn-sm px-3 rounded-pill" onclick="addToCart('Классик Бургер', 65)">
+                    + В корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="col">
+            <div class="card h-100 food-card p-3">
+              <img src="images/burger-cheese.jpg" alt="Двойной Чиз" class="food-img mb-3" onerror="this.style.display='none'">
+              <div class="card-body p-0 d-flex flex-column">
+                <h5 class="card-title fw-bold">Двойной Чиз</h5>
+                <p class="card-text text-muted small flex-grow-1">Две сочные котлеты, двойной расплавленный сыр и маринованные огурчики.</p>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="fw-bold fs-5 text-danger">85 леев</span>
+                  <button class="btn btn-brand btn-sm px-3 rounded-pill" onclick="addToCart('Двойной Чиз', 85)">
+                    + В корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="col">
+            <div class="card h-100 food-card p-3">
+              <img src="images/chicken.jpg" alt="Чикен Криспи" class="food-img mb-3" onerror="this.style.display='none'">
+              <div class="card-body p-0 d-flex flex-column">
+                <h5 class="card-title fw-bold">Чикен Криспи</h5>
+                <p class="card-text text-muted small flex-grow-1">Хрустящее куриное филе, свежий айсберг и нежный чесночный соус.</p>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="fw-bold fs-5 text-danger">60 леев</span>
+                  <button class="btn btn-brand btn-sm px-3 rounded-pill" onclick="addToCart('Чикен Криспи', 60)">
+                    + В корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 4 -->
+          <div class="col">
+            <div class="card h-100 food-card p-3">
+              <img src="images/fries.jpg" alt="Картофель Фри" class="food-img mb-3" onerror="this.style.display='none'">
+              <div class="card-body p-0 d-flex flex-column">
+                <h5 class="card-title fw-bold">Картофель Фри</h5>
+                <p class="card-text text-muted small flex-grow-1">Золотистая хрустящая картошка с морской солью (большая порция).</p>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="fw-bold fs-5 text-danger">35 леев</span>
+                  <button class="btn btn-brand btn-sm px-3 rounded-pill" onclick="addToCart('Картофель Фри', 35)">
+                    + В корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div> 
+          <!-- Карточка 5 -->
+          <div class="col">
+            <div class="card h-100 food-card p-3">
+              <img src="images/hotdog.jpg" alt="Хот-дог Гриль" class="food-img mb-3" onerror="this.style.display='none'">
+              <div class="card-body p-0 d-flex flex-column">
+                <h5 class="card-title fw-bold">Хот-дог Гриль</h5>
+                <p class="card-text text-muted small flex-grow-1">Поджаренная булочка, охотничья колбаска, горчица и кетчуп.</p>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="fw-bold fs-5 text-danger">45 леев</span>
+                  <button class="btn btn-brand btn-sm px-3 rounded-pill" onclick="addToCart('Хот-дог Гриль', 45)">
+                    + В корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 6 -->
+          <div class="col">
+            <div class="card h-100 food-card p-3">
+              <img src="images/lemonade.jpg" alt="Домашний Лимонад" class="food-img mb-3" onerror="this.style.display='none'">
+              <div class="card-body p-0 d-flex flex-column">
+                <h5 class="card-title fw-bold">Домашний Лимонад</h5>
+                <p class="card-text text-muted small flex-grow-1">Освежающий напиток с лимоном, мятой и льдом (0.5 л).</p>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="fw-bold fs-5 text-danger">25 леев</span>
+                  <button class="btn btn-brand btn-sm px-3 rounded-pill" onclick="addToCart('Домашний Лимонад', 25)">
+                    + В корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Правая колонка: КОРЗИНА -->
+      <div class="col-12 col-lg-4" id="cart-block">
+        <div class="card border-0 shadow-sm rounded-4 p-3 sticky-cart">
+          <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-3">
+            <h4 class="fw-bold m-0">🛒 Ваш заказ</h4>
+            <button class="btn btn-outline-secondary btn-sm" onclick="clearCart()">Очистить</button>
+          </div>
+
+          <div id="cart-items" class="mb-3">
+            <p class="text-muted text-center my-4">Корзина пока пуста. Добавьте что-нибудь вкусное!</p>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center border-top pt-3 mb-3">
+            <span class="fs-5 fw-semibold">Итого:</span>
+            <span class="fs-4 fw-bold text-danger"><span id="total-price">0</span> леев</span>
+          </div>
+
+          <button id="checkout-btn" class="btn btn-success btn-lg w-100 rounded-pill fw-semibold"
+                  data-bs-toggle="modal" data-bs-target="#orderModal" disabled>
+            Оформить заказ
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="navbar-custom text-white py-4 mt-5">
+    <div class="container text-center text-md-start">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 mb-2 mb-md-0">
+          <h5 class="fw-bold mb-1"> Бургер и Фри</h5>
+          <p class="small text-white-50 mb-0">Работаем ежедневно с 10:00 до 23:00 • Бельцы</p>
+        </div>
+        <div class="col-12 col-md-6 text-md-end">
+          <p class="mb-0 small">Телефон доставки: <strong>+373 (60) 123-456</strong></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0">
+        <div class="modal-header bg-warning-subtle">
+          <h5 class="modal-title fw-bold">Оформление доставки</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <form id="order-form">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Ваше имя</label>
+              <input type="text" id="client-name" class="form-control" placeholder="Например: Екатерина" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Номер телефона</label>
+              <input type="tel" id="client-phone" class="form-control" placeholder="069 000 000" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Адрес доставки</label>
+              <input type="text" id="client-address" class="form-control" placeholder="Улица, дом, квартира" required>
+            </div>
+            <div class="alert alert-light border d-flex justify-content-between align-items-center mb-0">
+              <span>К оплате курьеру:</span>
+              <strong class="fs-5 text-danger"><span id="modal-total">0</span> леев</strong>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Отмена</button>
+            <button type="submit" class="btn btn-brand rounded-pill px-4">Подтвердить заказ</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Подключаем JS-скрипт Bootstrap 5 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Логика корзины и заказа -->
+  <script>
+    const CART_KEY = 'burger_fri_cart';
+    let cart = [];
+
+    function loadCart() {
+      try {
+        cart = JSON.parse(localStorage.getItem(CART_KEY)) || [];
+      } catch {
+        cart = [];
+      }
+      renderCart();
+    }
+
+    function saveCart() {
+      localStorage.setItem(CART_KEY, JSON.stringify(cart));
+      renderCart();
+    }
+
+    function addToCart(name, price) {
+      const numericPrice = Number(price);
+      const existingItem = cart.find(item => item.name === name);
+      if (existingItem) {
+        existingItem.qty += 1;
+      } else {
+        cart.push({ name: name, price: numericPrice, qty: 1 });
+      }
+      saveCart();
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      saveCart();
+    }
+
+    function clearCart() {
+      cart = [];
+      saveCart();
+    }
+
+    function renderCart() {
+      const cartContainer = document.getElementById('cart-items');
+      const totalEl = document.getElementById('total-price');
+      const modalTotalEl = document.getElementById('modal-total');
+      const navCountEl = document.getElementById('nav-count');
+      const checkoutBtn = document.getElementById('checkout-btn');
+
+      if (cart.length === 0) {
+        cartContainer.innerHTML = '<p class="text-muted text-center my-4">Корзина пока пуста. Добавьте что-нибудь вкусное!</p>';
+        totalEl.textContent = '0';
+        modalTotalEl.textContent = '0';
+        navCountEl.textContent = '0';
+        checkoutBtn.disabled = true;
+        return;
+      }
+
+      let html = '<ul class="list-group list-group-flush">';
+      let totalSum = 0;
+      let totalCount = 0;
+
+      cart.forEach((item, index) => {
+        const itemSum = Number(item.price) * Number(item.qty);
+        totalSum += itemSum;
+        totalCount += Number(item.qty);
+
+        html += `
+          <li class="list-group-item px-0 d-flex justify-content-between align-items-center">
+            <div>
+              <div class="fw-semibold">${item.name}</div>
+              <small class="text-muted">${item.price} леев × ${item.qty} = ${itemSum} леев</small>
+            </div>
+            <div class="btn-group btn-group-sm">
+              <button class="btn btn-outline-secondary" onclick="changeQty(${index}, -1)">−</button>
+              <button class="btn btn-outline-secondary" onclick="changeQty(${index}, 1)">+</button>
+            </div>
+          </li>
+        ;
+      });
+
+      html += '</ul>';
+      cartContainer.innerHTML = html;
+
+      totalEl.textContent = totalSum;
+      modalTotalEl.textContent = totalSum;
+      navCountEl.textContent = totalCount;
+      checkoutBtn.disabled = false;
+    }
+
+    document.getElementById('order-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('client-name').value;
+      const address = document.getElementById('client-address').value;
+      const finalSum = document.getElementById('total-price').textContent;
+
+      const modalEl = document.getElementById('orderModal');
+      const modalInstance = bootstrap.Modal.getInstance(modalEl);
+      modalInstance.hide();
+
+      alert(Спасибо, ${name}! Ваш заказ на сумму ${finalSum} леев принят.\nДоставим по адресу: ${address} в течение 30 минут!`);
+
+      this.reset();
+      clearCart();
+    });
+
+    loadCart();
+  </script>
+</body>
+</html>
+    
